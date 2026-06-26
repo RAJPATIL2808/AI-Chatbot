@@ -1,0 +1,32 @@
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+    margin-top: 50px;
+}
+
+h1 {
+    text-align: center;
+}
+
+input {
+    width: 80%;
+    padding: 12px;
+}
+
+button {
+    padding: 12px;
+    cursor: pointer;
+}
+
+.response {
+    margin-top: 20px;
+    padding: 20px;
+    background: #1e293b;
+    border-radius: 10px;
+}
